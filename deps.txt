@@ -1,0 +1,117 @@
+
+> Task :app:dependencies
+
+------------------------------------------------------------
+Project ':app'
+------------------------------------------------------------
+
+androidApis - Configuration providing various types of Android JAR file
+No dependencies
+
+androidJdkImage - Configuration providing JDK image for compiling Java 9+ sources
+No dependencies
+
+androidTestAnnotationProcessor - Classpath for the annotation processor for 'androidTest'. (n)
+No dependencies
+
+androidTestApi (n)
+No dependencies
+
+androidTestApiDependenciesMetadata
+No dependencies
+
+androidTestCompileOnly - Compile only dependencies for 'androidTest' sources. (n)
+No dependencies
+
+androidTestCompileOnlyDependenciesMetadata
+No dependencies
+
+androidTestDebugAnnotationProcessor - Classpath for the annotation processor for 'androidTestDebug'. (n)
+No dependencies
+
+androidTestDebugApi (n)
+No dependencies
+
+androidTestDebugApiDependenciesMetadata
+No dependencies
+
+androidTestDebugCompileOnly - Compile only dependencies for 'androidTestDebug' sources. (n)
+No dependencies
+
+androidTestDebugCompileOnlyDependenciesMetadata
+No dependencies
+
+androidTestDebugImplementation - Implementation only dependencies for 'androidTestDebug' sources. (n)
+No dependencies
+
+androidTestDebugImplementationDependenciesMetadata
+No dependencies
+
+androidTestDebugIntransitiveDependenciesMetadata
+No dependencies
+
+androidTestDebugRuntimeOnly - Runtime only dependencies for 'androidTestDebug' sources. (n)
+No dependencies
+
+androidTestDebugWearApp - Link to a wear app to embed for object 'androidTestDebug'. (n)
+No dependencies
+
+androidTestImplementation - Implementation only dependencies for 'androidTest' sources. (n)
++--- androidx.test.ext:junit:1.1.5 (n)
++--- androidx.test.espresso:espresso-core:3.5.1 (n)
++--- androidx.compose:compose-bom:2023.06.01 (n)
+\--- androidx.compose.ui:ui-test-junit4 (n)
+
+androidTestImplementationDependenciesMetadata
+
+> Task :app:dependencies FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:dependencies'.
+> Configuration `:app:androidTestImplementationDependenciesMetadata` contains AndroidX dependencies, but the `android.useAndroidX` property is not enabled, which may cause runtime issues.
+  Set `android.useAndroidX=true` in the `gradle.properties` file and retry.
+  The following AndroidX dependencies are detected:
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.ext:junit:1.1.5
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.ext:junit:1.1.5 -> androidx.test:core:1.5.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui-geometry:1.4.3 -> androidx.annotation:annotation:1.5.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.ext:junit:1.1.5 -> androidx.test:monitor:1.6.1
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1 -> androidx.test:annotation:1.0.1
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1 -> androidx.test:annotation:1.0.1 -> androidx.annotation:annotation-experimental:1.1.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1 -> androidx.test:runner:1.5.2 -> androidx.tracing:tracing:1.0.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1 -> androidx.test:runner:1.5.2 -> androidx.test.services:storage:1.4.2
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.ext:junit:1.1.5 -> androidx.test:core:1.5.0 -> androidx.lifecycle:lifecycle-common:2.3.1
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.ext:junit:1.1.5 -> androidx.test:core:1.5.0 -> androidx.concurrent:concurrent-futures:1.1.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1 -> androidx.test:runner:1.5.2
+  :app:androidTestImplementationDependenciesMetadata -> androidx.test.espresso:espresso-core:3.5.1 -> androidx.test.espresso:espresso-idling-resource:3.5.1
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.core:core:1.1.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.lifecycle:lifecycle-runtime:2.3.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.lifecycle:lifecycle-runtime:2.3.0 -> androidx.arch.core:core-common:2.1.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.core:core:1.1.0 -> androidx.versionedparcelable:versionedparcelable:1.1.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.core:core:1.1.0 -> androidx.collection:collection:1.0.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.lifecycle:lifecycle-viewmodel:2.3.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.savedstate:savedstate:1.1.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose.ui:ui-test-junit4:1.4.3 -> androidx.activity:activity:1.2.1 -> androidx.lifecycle:lifecycle-viewmodel-savedstate:2.3.0 -> androidx.lifecycle:lifecycle-livedata-core:2.3.0
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui-test:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.runtime:runtime:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.runtime:runtime-saveable:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui-geometry:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui-graphics:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui-unit:1.4.3
+  :app:androidTestImplementationDependenciesMetadata -> androidx.compose:compose-bom:2023.06.01 -> androidx.compose.ui:ui-text:1.4.3
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 24s
+1 actionable task: 1 executed

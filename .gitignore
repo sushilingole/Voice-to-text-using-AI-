@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Proguard
+proguard-logs
+
+# Log files
+*.log
+*.txt
+!proguard-rules.pro
+!README.md
+!USER_MANUAL.md
+
+# Heap dumps
+*.hprof
+
+# VS Code
+.vscode/
+
+# Android Studio
+.idea/
+*.iws
+*.iml
+*.ipr

@@ -1,0 +1,14 @@
+PyQt6
+openwakeword
+faster-whisper
+pyaudio
+sounddevice
+numpy
+pywinauto
+psutil
+AppOpener
+edge-tts
+pyttsx3
+keyboard
+requests
+openai
